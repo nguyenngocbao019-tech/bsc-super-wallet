@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BSC Super Wallet</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <header class="topbar">
+      <h1>BSC Super Wallet</h1>
+      <span id="networkBadge" class="badge">BSC Testnet</span>
+    </header>
+
+    <section id="onboardingView" class="card">
+      <h2>Khởi tạo ví Non-Custodial</h2>
+      <p class="hint">Tạo ví mới hoặc nhập cụm từ khôi phục 12 từ để bắt đầu trên BNB Smart Chain.</p>
+
+      <div class="btn-group">
+        <button id="createWalletBtn" class="btn primary">Tạo ví mới (12 từ)</button>
+      </div>
+
+      <div class="divider">hoặc nhập ví có sẵn</div>
+
+      <textarea id="mnemonicInput" rows="3" placeholder="Nhập cụm 12 từ khôi phục, cách nhau bởi dấu cách..."></textarea>
+      <button id="importWalletBtn" class="btn secondary">Khôi phục ví</button>
+    </section>
+
+    <section id="walletView" class="card hidden">
+      <div class="wallet-meta">
+        <div class="label">Địa chỉ ví của bạn</div>
+        <div id="walletAddress" class="address-box">0x...</div>
+        <button id="copyAddressBtn" class="btn
